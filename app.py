@@ -24,8 +24,17 @@ st.set_page_config(
     page_icon="💻",
     layout="wide"
 )
-
-st.markdown("<h3 style='font-size: 24px;'>💻 Inteligência Preditiva de Churn — Licenciamento de Tecnologia</h3>", unsafe_allow_html=True)
+# Oculta o menu superior direito (ícone do GitHub, Deploy e opções) e o rodapé padrão
+hide_streamlit_style = """
+    <style>
+    #MainMenu {visibility: hidden;}
+    header {visibility: hidden;}
+    footer {visibility: hidden;}
+    [data-testid="stToolbar"] {visibility: hidden; display: none;}
+    [data-testid="stDecoration"] {display: none;}
+    </style>
+"""
+st.markdown(hide_streamlit_style, unsafe_allow_html=True)
 
 # ---------------------------------------------------------
 # 1. GERAÇÃO DE DADOS REALISTAS DO SETOR DE LICENCIAMENTO
